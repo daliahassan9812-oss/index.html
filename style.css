@@ -1,0 +1,165 @@
+/* Reset */
+•⁠  ⁠{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a; /* dark blue */
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    margin: auto;
+    max-width: 1100px;
+}
+
+/* Header */
+header {
+    background: #592c52;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(146, 74, 74, 0.5);
+    text-align: center;
+}
+
+header h1 {
+    text-align: center;
+    color: #32d9a4;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #2a596d;
+}
+
+/* Main */
+main {
+    padding: 30px 0;
+}
+
+/* Sections */
+section {
+    margin-bottom: 30px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+}
+
+table th {
+    background: #1e3e50;
+    color: #0f172a;
+}
+
+table tr:nth-child(even) {
+    background: #334155;
+}
+
+table tr:hover {
+    background: #475569;
+    transition: 0.3s;
+}
+
+/* Form */
+form {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+
+form input:focus, form textarea:focus {
+    border: 2px solid #68767b;
+}
+.box{
+    text-align: center;
+    margin: 50px auto;
+}
+card1{
+    margin: 50px;
+    width: 50%;
+}
+card2{
+    margin: 50px;
+    width: 50%;
+}
+card3{
+    margin: 50px;
+    width: 50%;
+}
+/* Button */
+button {
+    background: #7d939c;
+    color: #0f172a;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #627076;
+}
+
+/* Footer */
+footer {
+    background: hsl(0, 69%, 16%);
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    table th, table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
